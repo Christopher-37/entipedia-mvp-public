@@ -1,0 +1,27 @@
+{
+  "version": "5",
+  "dialect": "pg",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1762818495849,
+      "tag": "0000_remarkable_hex",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1762827682103,
+      "tag": "0001_gray_jazinda",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1762828230952,
+      "tag": "0002_tiny_joystick",
+      "breakpoints": true
+    }
+  ]
+}

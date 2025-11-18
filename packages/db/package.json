@@ -1,0 +1,32 @@
+{
+  "name": "@entipedia/db",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "bun --env-file=../../.env run src/migrate.ts",
+    "db:seed": "bun --env-file=../../.env run src/seed.ts",
+    "db:studio": "bun --env-file=../../.env drizzle-kit studio",
+    "lint": "eslint .",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@entipedia/core": "workspace:*",
+    "@entipedia/utils": "workspace:*",
+    "@neondatabase/serverless": "^0.9.5",
+    "drizzle-orm": "^0.44.7"
+  },
+  "devDependencies": {
+    "@entipedia/config": "workspace:*",
+    "@types/node": "^20.10.6",
+    "@types/pg": "^8.15.6",
+    "@types/ws": "^8.18.1",
+    "drizzle-kit": "^0.31.6",
+    "eslint": "^8.56.0",
+    "pg": "^8.16.3",
+    "typescript": "^5.3.3",
+    "ws": "^8.18.3"
+  }
+}

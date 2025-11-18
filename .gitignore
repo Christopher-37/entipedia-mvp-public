@@ -1,0 +1,90 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Bun
+.bun/
+bun.lockb
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# Next.js
+.next/
+out/
+build/
+dist/
+.vercel/
+
+# Production builds
+*.tsbuildinfo
+*.log
+
+# Environment variables
+.env
+.env*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+bun-debug.log*
+
+# IDE & Editors
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+.windsurf/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS Files
+Thumbs.db
+Desktop.ini
+
+# TypeScript
+*.tsbuildinfo
+.eslintcache
+
+# Monorepo cache
+.turbo/
+.cache/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# AWS & Secrets
+.aws/
+*.pem
+*_accessKeys.csv
+*_credentials.csv
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Sentry
+.sentryclirc
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
+
+.vercel
